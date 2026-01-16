@@ -1,0 +1,60 @@
+.gold {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gold-inner {
+  max-width: 900px;
+  padding: 2rem;
+}
+
+.gold-title {
+  font-family: 'Merriweather', serif;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--accent-gold);
+}
+
+/* Grid vrednosti */
+.gold-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+}
+
+/* Svaka vrednost */
+.gold-item {
+  padding: 1.8rem 1.4rem;
+  border: 1px solid rgba(211, 177, 106, 0.25);
+  text-align: center;
+  opacity: 0;
+  animation: goldFade 0.9s ease forwards;
+}
+
+.gold-item h3 {
+  font-family: 'Merriweather', serif;
+  color: var(--accent-gold);
+  margin-bottom: 0.8rem;
+  font-size: 1.25rem;
+}
+
+.gold-item p {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+/* Animacija */
+@keyframes goldFade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

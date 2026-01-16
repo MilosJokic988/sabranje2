@@ -1,0 +1,70 @@
+.home {
+  width: 100%;
+  padding: 15rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.home-inner {
+  max-width: 700px;
+  padding: 2rem;
+  animation: homeFade 1.2s ease forwards;
+  opacity: 0;
+}
+
+.home-title {
+  font-family: 'Merriweather', serif;
+  font-size: clamp(2.8rem, 6vw, 4.2rem);
+  letter-spacing: 0.15em;
+  color: var(--accent-gold);
+  margin-bottom: 1.2rem;
+  animation: letterFade 1.5s ease forwards;
+}
+
+
+.home-subtitle {
+  font-size: 1.15rem;
+  opacity: 0.85;
+  margin-bottom: 2rem;
+}
+
+.home-divider {
+  width: 80px;
+  height: 2px;
+  background: var(--accent-gold);
+  margin: 0 auto 2rem auto;
+  opacity: 0.8;
+}
+
+.home-quote {
+  font-style: italic;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+/* Animacija */
+@keyframes homeFade {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes letterFade {
+  from {
+    opacity: 0;
+    letter-spacing: 0.5em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.15em;
+  }
+}
